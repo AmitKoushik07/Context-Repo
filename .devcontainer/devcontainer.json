@@ -10,7 +10,10 @@
   },
   "forwardPorts": [8080],
   "portsAttributes": {
-    "8080": { "label": "Context Repository API" }
+    "8080": {
+      "label": "Context Repository API",
+      "onAutoForward": "openPreview"
+    }
   },
   "postCreateCommand": "mvn -q -DskipTests compile || true",
   "customizations": {
